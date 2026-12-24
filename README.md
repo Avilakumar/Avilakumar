@@ -87,7 +87,9 @@ Malla Reddy Engineering College (MREC), India
 
 I'm always interested in connecting with people working in Data Science, Artificial Intelligence, Machine Learning and Data Engineering.
 
-- 💼 LinkedIn: [[Connect with me]([https://www.linkedin.com/in/avilakumar02/])]
+## 🔗 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/in/avilakumar02/]
 - 📧 Email: avilakumarr02@gmail.com
 
 ---
