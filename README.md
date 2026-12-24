@@ -78,16 +78,10 @@ I'm passionate about transforming data into meaningful insights and building int
 University of Europe for Applied Sciences, Germany
 
 **Bachelor's Degree in Technology (B.Tech)**
-
  Malla Reddy Engineering College (MREC), India
  
 ---
 
-## 📊 GitHub Activity
-
-![GitHub Profile Views](https://komarev.com/ghpvc/?username=Avilakumar&color=blueviolet&style=flat)
-
----
 
 ## 🤝 Let's Connect!
 
@@ -95,7 +89,6 @@ I'm always interested in connecting with people working in Data Science, Artific
 
 - 💼 LinkedIn: [[Connect with me]([https://www.linkedin.com/in/avilakumar02/])]
 - 📧 Email: avilakumarr02@gmail.com
-- 💻 GitHub: [Explore my repositories](https://github.com/Avilakumar)
 
 ---
 
