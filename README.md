@@ -78,7 +78,7 @@ I'm passionate about transforming data into meaningful insights and building int
 University of Europe for Applied Sciences, Germany
 
 **Bachelor's Degree in Technology (B.Tech)**
- Malla Reddy Engineering College (MREC), India
+Malla Reddy Engineering College (MREC), India
  
 ---
 
