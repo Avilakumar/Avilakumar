@@ -89,4 +89,11 @@ Malla Reddy Engineering College (MREC), India
 
 ---
 
+## 💼 Open to Opportunities
+
+Actively seeking internship and working student opportunities in Data Science, Machine Learning, AI and Data Engineering.  
+Eager to apply my technical skills, gain industry experience and contribute to real-world projects.  
+📍 Based in Berlin, Germany | Open to opportunities across Germany.
+
+
 ⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories and projects.*
