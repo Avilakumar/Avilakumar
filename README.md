@@ -50,27 +50,22 @@ I'm passionate about transforming data into meaningful insights and building int
 
 ## 🚀 Featured Projects
 
-### 1. Smart Renewable Energy Monitoring & Prediction System
-- Developing a data engineering pipeline for renewable energy monitoring and forecasting.
-- Working with solar energy, wind energy, weather and grid demand datasets.
-- Technologies: Python, Kafka, PySpark, Airflow, PostgreSQL and Machine Learning.
-
-### 2. SmartCart – Hybrid ML Personalized E-commerce Recommendation System
+### 1. SmartCart – Hybrid ML Personalized E-commerce Recommendation System
 - Developed a personalized product recommendation system using customer purchase behaviour.
 - Implemented a machine learning pipeline and interactive Streamlit application.
 - Technologies: Python, Pandas, Scikit-learn and Streamlit.
 
-### 3. Weapon Detection in Surveillance
-- Developed an object detection solution using deep learning and transfer learning.
-- Explored CNN, MobileNetV2 and YOLO-based approaches.
-- Technologies: Python, PyTorch, TensorFlow, OpenCV and YOLO.
+### 2. Damaged Package Detection
+- Developing a computer vision-based solution to identify damaged packages from images.
+- Focused on automated package inspection and damage detection.
+- Technologies: Python, Deep Learning, Computer Vision and OpenCV.
 
-### 4. CookFlow AI – AI Content Automation
-- Building an AI-powered workflow to generate cooking video metadata and content.
-- Exploring automation using generative AI and APIs.
-- Technologies: Python, Google Gemini API and YouTube API.
+### 3. Mental Health Risk Prediction
+- Developing a machine learning-based system to predict potential mental health risks using data-driven analysis.
+- Focused on data preprocessing, exploratory data analysis, feature selection and predictive modelling.
+- Technologies: Python, Pandas, NumPy, Scikit-learn and Machine Learning.
 
-### 5. AI Escape Room
+### 4. AI Escape Room
 - Developed an interactive AI-based escape room application.
 - Implemented game logic and interactive application workflows.
 - Technologies: Python and Streamlit.
@@ -84,11 +79,13 @@ University of Europe for Applied Sciences, Germany
 
 **Bachelor's Degree in Technology (B.Tech)**
 
+ Malla Reddy Engineering College (MREC), India
+ 
 ---
 
 ## 📊 GitHub Activity
 
-![GitHub Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blueviolet&style=flat)
+![GitHub Profile Views](https://komarev.com/ghpvc/?username=Avilakumar&color=blueviolet&style=flat)
 
 ---
 
@@ -96,9 +93,9 @@ University of Europe for Applied Sciences, Germany
 
 I'm always interested in connecting with people working in Data Science, Artificial Intelligence, Machine Learning and Data Engineering.
 
-- 💼 LinkedIn: [[Connect with me]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/avilakumar02/))]
+- 💼 LinkedIn: [[Connect with me]([https://www.linkedin.com/in/avilakumar02/])]
 - 📧 Email: avilakumarr02@gmail.com
-- 💻 GitHub: [Explore my repositories](https://github.com/YOUR_GITHUB_USERNAME)
+- 💻 GitHub: [Explore my repositories](https://github.com/Avilakumar)
 
 ---
 
