@@ -50,23 +50,26 @@ I'm passionate about transforming data into meaningful insights and building int
 
 ## 🚀 Featured Projects
 
-### 1. SmartCart – Hybrid ML Personalized E-commerce Recommendation System
+### 🛒 01. SmartCart – Hybrid ML Personalized E-commerce Recommendation System
+🤖 Category: Machine Learning | Recommendation Systems
 - Developed a personalized product recommendation system using customer purchase behaviour.
 - Implemented a machine learning pipeline and interactive Streamlit application.
 - Technologies: Python, Pandas, Scikit-learn and Streamlit.
 
-### 2. Damaged Package Detection
+### 📦 02. Damaged Package Detection
+👁️ Category: Computer Vision | Deep Learning
 - Developing a computer vision-based solution to identify damaged packages from images.
 - Focused on automated package inspection and damage detection.
 - Technologies: Python, Deep Learning, Computer Vision and OpenCV.
 
-### 3. Mental Health Risk Prediction
+### 🧠 03. Mental Health Risk Prediction
+📊 Category: Machine Learning | Predictive Analytics
 - Developing a machine learning-based system to predict potential mental health risks using data-driven analysis.
 - Focused on data preprocessing, exploratory data analysis, feature selection and predictive modelling.
 - Technologies: Python, Pandas, NumPy, Scikit-learn and Machine Learning.
 
-### 4. AI Escape Room
-- Developed an interactive AI-based escape room application.
+### 🔐 04. AI Escape Room- Developed an interactive AI-based escape room application.
+🎮 Category: Artificial Intelligence | Interactive Applications
 - Implemented game logic and interactive application workflows.
 - Technologies: Python and Streamlit.
 
@@ -89,11 +92,27 @@ Malla Reddy Engineering College (MREC), India
 
 ---
 
-## 💼 Open to Opportunities
+---
 
-Actively seeking internship and working student opportunities in Data Science, Machine Learning, AI and Data Engineering.  
-Eager to apply my technical skills, gain industry experience and contribute to real-world projects.  
-📍 Based in Berlin, Germany | Open to opportunities across Germany.
+## 📈 What I'm Exploring
 
+- Strengthening my skills in Machine Learning and Deep Learning.
+- Experimenting with LLMs and Generative AI applications.
+- Exploring intelligent AI agents and workflow automation.
+- Learning scalable data pipelines and big data technologies.
+- Exploring cloud-based data and AI solutions.
+- Turning data science concepts into practical applications.
+
+---
+
+## 🎯 Career Interests
+
+I'm looking forward to applying my knowledge and project experience to real-world challenges in **Data Science, AI, Machine Learning and Data Engineering**.
+
+- 💼 Interested in Internships & Working Student roles.
+- 🔍 Open to learning, collaborating and contributing to innovative projects.
+- 📍 Based in Berlin, Germany | Open to opportunities across Germany.
+
+---
 
 ⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories and projects.*
